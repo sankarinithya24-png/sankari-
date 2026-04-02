@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Investment Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>💰 Investment Planner for Beginners</h1>
+
+    <p>This website helps beginners to plan their investments easily.</p>
+
+    <h2>Types of Investment</h2>
+    <ul>
+        <li>Fixed Deposit</li>
+        <li>Mutual Funds</li>
+        <li>Stocks</li>
+        <li>Gold</li>
+    </ul>
+
+    <h2>Simple Plan</h2>
+    <p>50% Mutual Funds | 30% FD | 20% Gold</p>
+
+    <!-- BUTTON -->
+    <button onclick="showMessage()">Click Me</button>
+
+    <!-- VERY IMPORTANT (DON'T REMOVE) -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+body {
+    font-family: Arial;
+    background-color: #f0f8ff;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+h2 {
+    color: green;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: orange;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: darkorange;
+}
+
+ul {
+    list-style: none;
+}
+function showMessage() {
+    alert("Start your investment journey!");
+}
